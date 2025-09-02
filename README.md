@@ -42,6 +42,6 @@ Application will be serving on http://localhost:3000
 
 ## Developed By
 
-- Gaurav Ghai
+- Amit Jain
 
 ---
